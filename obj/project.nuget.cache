@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "RoQYC2H1RSg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\samet.ugrac\\Desktop\\DocumentToPdf-main\\DocumentToPdfConverter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\samet.ugrac\\.nuget\\packages\\microsoft.office.interop.excel\\15.0.4795.1001\\microsoft.office.interop.excel.15.0.4795.1001.nupkg.sha512",
+    "C:\\Users\\samet.ugrac\\.nuget\\packages\\microsoft.office.interop.word\\15.0.4797.1004\\microsoft.office.interop.word.15.0.4797.1004.nupkg.sha512"
+  ],
+  "logs": []
+}
